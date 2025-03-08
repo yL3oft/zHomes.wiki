@@ -5,7 +5,7 @@ You can find pretty much all you need to know about PlaceholderAPI in the [Place
 ### Here is a list of all the placeholders zHomes add has a [hook](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki/PlaceholderExpansion) to PlaceholderAPI
 | Identifier | Description | Output |
 | --- | --- | --- |
-| %zhomes_hashome_<<home>>% | Check if the player contains the home in <home> | True or False |
+| %zhomes_hashome_[home]% | Check if the player contains the home in <home> | True or False |
 | %zhomes_numberofhomes% | Count up all players homes | Number |
 | %zhomes_homes% | Gets player's homes, in the same format as /homes | Text |
 | %zhomes_limit% | Gets the player limit of homes | Number |
