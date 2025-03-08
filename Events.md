@@ -8,9 +8,9 @@ The Event usually is called after the code reachs something it may be usefull to
 ## Example
 Heres an example code of a event when a player executes the /sethome command (PreExecuteEvent):
 ```
-package me.leonardo.zhomes.api.examples;
+package me.yleoft.zHomes.api.examples;
 
-import me.leonardo.zhomes.api.events.PreExecuteSethomeCommandEvent;
+import me.yleoft.zHomes.api.events.PreExecuteSethomeCommandEvent;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
@@ -29,9 +29,9 @@ public class ExampleEvent implements Listener {
 
 And here is an example code of a event when a player executes the /sethome (Home) command (ExecuteEvent):
 ```
-package me.leonardo.zhomes.api.examples;
+package me.yleoft.zHomes.api.examples;
 
-import me.leonardo.zhomes.api.events.ExecuteSethomeCommandEvent;
+import me.yleoft.zHomes.api.events.ExecuteSethomeCommandEvent;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
