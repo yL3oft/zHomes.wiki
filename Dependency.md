@@ -1,4 +1,4 @@
-For maven users, you can add the API dependency like this:
+For Maven users, you can add the API dependency like this:
 ```
 <repositories>
   <!-- Jitpack Repository -->
@@ -17,4 +17,18 @@ For maven users, you can add the API dependency like this:
     <scope>provided</scope>
   </dependency>
 </dependencies>
+```
+For Gradle users, you can add the API dependency like this:
+```
+dependencyResolutionManagement {
+	repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+	repositories {
+		mavenCentral()
+		maven { url 'https://jitpack.io' }
+	}
+}
+
+dependencies {
+	implementation 'com.github.yL3oft:zHomes:Tag'
+}
 ```
