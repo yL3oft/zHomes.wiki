@@ -51,20 +51,20 @@ public class ExampleEvent implements Listener {
 ```
 ## List of events
 ### Here is a list of all of the events:
-`PreExecuteSethomeCommandEvent` (Called when **/sethome** command is execute by a player)
+`PreExecuteSethomeCommandEvent` (Called when **/sethome** command is executed by a player)
 
-`PreExecuteDelhomeCommandEvent`  (Called when **/delhome** command is execute by a player)
+`PreExecuteDelhomeCommandEvent`  (Called when **/delhome** command is executed by a player)
 
-`PreExecuteHomeCommandEvent`  (Called when **/home** command is execute by a player)
+`PreExecuteHomeCommandEvent`  (Called when **/home** command is executed by a player)
 
-`ExecuteSethomeCommandEvent` (Called when **/sethome (Home)** command is execute by a player)
+`ExecuteSethomeCommandEvent` (Called when **/sethome (Home)** command is executed by a player)
 
-`ExecuteDelhomeCommandEvent` (Called when **/delhome (Home)** command is execute by a player)
+`ExecuteDelhomeCommandEvent` (Called when **/delhome (Home)** command is executed by a player)
 
-`ExecuteHomeCommandEvent` (Called when **/home (Home)** command is execute by a player)
+`ExecuteHomeCommandEvent` (Called when **/home (Home)** command is executed by a player)
 
-`ExecuteHomesCommandEvent` (Called when **/homes** command is execute by a player)
+`ExecuteHomesCommandEvent` (Called when **/homes** command is executed by a player)
 
-`ExecuteMainCommandEvent` (Called when **/zhomes** command is execute by a player)
+`ExecuteMainCommandEvent` (Called when **/zhomes** command is executed by a player)
 
 `TeleportToHomeEvent` (Called when a player is teleported to a home)
