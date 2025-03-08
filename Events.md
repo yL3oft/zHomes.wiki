@@ -65,6 +65,6 @@ public class ExampleEvent implements Listener {
 
 `ExecuteHomesCommandEvent` (Called when **/homes** command is execute by a player)
 
-`ExecuteZhomesCommandEvent` (Called when **/zhomes** command is execute by a player)
+`ExecuteMainCommandEvent` (Called when **/zhomes** command is execute by a player)
 
 `TeleportToHomeEvent` (Called when a player is teleported to a home)
