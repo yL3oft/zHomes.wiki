@@ -4,6 +4,6 @@ It is compiled with Java 17, so supports every java above 17
 # Supported server software & versions
 | Software Type | Software Name                    | Software Version |
 | ------------- | -------------------------------- | ---------------- |
-| Vanilla       | [Bukkit](https://getbukkit.org), [Spigot](https://getbukkit.org/download/spigot), [Paper](https://papermc.io/downloads/paper), [Purpur](https://purpurmc.org/download/purpur), [PufferFish](https://pufferfish.host/downloads)  | ✔ (1.8 - 1.21) |
+| Vanilla       | [Bukkit](https://getbukkit.org), [Spigot](https://getbukkit.org/download/spigot), [Paper](https://papermc.io/downloads/paper), [Purpur](https://purpurmc.org/download/purpur), [PufferFish](https://pufferfish.host/downloads)  | ✔ (1.8 & 1.13 - 1.21) |
 | Proxy         | [BungeeCord](https://ci.md-5.net/job/BungeeCord/), [Velocity](https://papermc.io/downloads/velocity)  | ❌ NOT SUPPORTED |
 | The others    | [Sponge](https://spongepowered.org), [Fabric](https://fabricmc.net), [Forge](https://forums.minecraftforge.net), Thermos, [Magma](https://magmafoundation.org), [Mohist](https://mohistmc.com), CatServer  | NOT TESTED |
