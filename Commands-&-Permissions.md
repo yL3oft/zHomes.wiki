@@ -17,9 +17,17 @@
 ## /zhomes (reload|rl)
 * **Permission:** `zhomes.commands.zhomes.reload` (Default: op)
 * **Description:** Reload the plugin
-## /zhomes migrate
-* **Permission:** `zhomes.commands.zhomes.migrate` (Default: op)
-* **Description:** Migrates the local databse to MySQL database
+## /zhomes converter
+* **Permission:** `zhomes.commands.zhomes.converter` (Default: op)
+* **Description:** Use to convert data from a place to another (Ex: Sqlite to Mysql or Essentials to zHomes)
+### Convertion Types
+| Command | From | To |
+| ------- | ---- | -- |
+| /zhomes converter sqlitetomysql | SqLite | MySQL |
+| /zhomes converter mysqltosqlite | MySQL | SqLite |
+| /zhomes converter essentials | [Essentials Plugin](https://essentialsx.net/downloads.html) | Current database |
+| /zhomes converter sethome | [SetHome Plugin](https://www.spigotmc.org/resources/set-home.32748/) | Current database |
+| /zhomes converter ultimatehomes | [UltimateHomes Plugin](https://www.spigotmc.org/resources/%E3%80%90ultimatehomes%E3%80%91-highly-configurable-player-sethome-system-1-8-1-21.64210/) | Current database |
 
 # Permissions
 | Permission | Use |
