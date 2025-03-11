@@ -29,6 +29,6 @@ dependencyResolutionManagement {
 }
 
 dependencies {
-	implementation 'com.github.yL3oft:zHomes:Tag'
+	implementation 'com.github.yL3oft:zHomes:1.2.0'
 }
 ```
