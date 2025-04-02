@@ -25,6 +25,8 @@
 | ------- | ---- | -- |
 | /zhomes converter sqlitetomysql | SqLite | MySQL |
 | /zhomes converter mysqltosqlite | MySQL | SqLite |
+| /zhomes converter sqlitetomariadb | SqLite | MariaDB |
+| /zhomes converter mariadbtosqlite | MySQL | MariaDB |
 | /zhomes converter essentials | [Essentials Plugin](https://essentialsx.net/downloads.html) | Current database |
 | /zhomes converter sethome | [SetHome Plugin](https://www.spigotmc.org/resources/set-home.32748/) | Current database |
 | /zhomes converter ultimatehomes | [UltimateHomes Plugin](https://www.spigotmc.org/resources/%E3%80%90ultimatehomes%E3%80%91-highly-configurable-player-sethome-system-1-8-1-21.64210/) | Current database |
