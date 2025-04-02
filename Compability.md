@@ -1,6 +1,6 @@
 # Requirements
 zHomes doesn't depend on any other other plugins, however, it does **soft depend** of some plugins, like [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
-It is compiled with Java 17, so supports every java above 17
+It is compiled with Java 8, so supports every java above 8
 # Supported server software & versions
 | Software Type | Software Name                    | Software Version |
 | ------------- | -------------------------------- | ---------------- |
