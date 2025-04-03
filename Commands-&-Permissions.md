@@ -23,13 +23,20 @@
 ### Convertion Types
 | Command | From | To |
 | ------- | ---- | -- |
+| /zhomes converter sqlitetoh2 | SqLite | H2Database |
 | /zhomes converter sqlitetomysql | SqLite | MySQL |
-| /zhomes converter mysqltosqlite | MySQL | SqLite |
 | /zhomes converter sqlitetomariadb | SqLite | MariaDB |
+| /zhomes converter mysqltosqlite | MySQL | SqLite |
+| /zhomes converter mysqltoh2 | MySQL | H2Database |
 | /zhomes converter mariadbtosqlite | MariaDB | SQLite |
+| /zhomes converter mariadbtoh2 | MariaDB | H2Database |
+| /zhomes converter h2tosqlite | H2Database | SQLite |
+| /zhomes converter h2tomysql | H2Database | MySQL |
+| /zhomes converter h2tomariadb | H2Database | MariaDB |
 | /zhomes converter essentials | [Essentials Plugin](https://essentialsx.net/downloads.html) | Current database |
 | /zhomes converter sethome | [SetHome Plugin](https://www.spigotmc.org/resources/set-home.32748/) | Current database |
 | /zhomes converter ultimatehomes | [UltimateHomes Plugin](https://www.spigotmc.org/resources/%E3%80%90ultimatehomes%E3%80%91-highly-configurable-player-sethome-system-1-8-1-21.64210/) | Current database |
+| /zhomes converter xhomes| [Xhomes Plugin](https://www.spigotmc.org/resources/xhomes.120062/) | Current database |
 
 # Permissions
 | Permission | Use |
