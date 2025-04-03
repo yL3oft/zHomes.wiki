@@ -6,5 +6,5 @@ It is compiled with Java 8, so supports every java above 8
 | ------------- | -------------------------------- | ---------------- |
 | Vanilla       | [Bukkit](https://getbukkit.org), [Spigot](https://getbukkit.org/download/spigot), [Paper](https://papermc.io/downloads/paper), [Purpur](https://purpurmc.org/download/purpur), [PufferFish](https://pufferfish.host/downloads)  | ✔ (1.8.x - 1.21.x) |
 | Vanilla       | [Folia](https://papermc.io/software/folia)  | ✔ (1.20.x - 1.21.x) |
-| Proxy         | [BungeeCord](https://ci.md-5.net/job/BungeeCord/), [Velocity](https://papermc.io/downloads/velocity)  | ❌ NOT SUPPORTED |
+| Proxy         | [BungeeCord](https://ci.md-5.net/job/BungeeCord/), [Velocity](https://papermc.io/downloads/velocity)  | 🛠️ COMING SOON|
 | The others    | [Sponge](https://spongepowered.org), [Fabric](https://fabricmc.net), [Forge](https://forums.minecraftforge.net), Thermos, [Magma](https://magmafoundation.org), [Mohist](https://mohistmc.com), CatServer  | NOT TESTED |
