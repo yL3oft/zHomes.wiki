@@ -1,9 +1,9 @@
 ## Types of events
 Every command that have a argument for home, for example /sethome **(Home)**, will have 2 events:
 ### **PreEvent:**
-The PreEvent usually is called exactly when the command/actions is executed.
+The PreEvent usually is called right after the command is executed.
 ### **Event:**
-The Event usually is called after the code reachs something it may be usefull to y'all, like in /home when the argument (Home) is passed, so in the event you can do event.getHome();
+The Event usually is called after the the command is executed (Can still be cancelled)
 
 ## Example
 Heres an example code of a event when a player executes the /sethome command (PreExecuteEvent):
