@@ -4,5 +4,5 @@
 * [**Compability**](https://github.com/yL3oft/zHomes/wiki/Compability)
 * [**PlaceholderAPI**](https://github.com/yL3oft/zHomes/wiki/PlaceholderAPI)
 ## Developers
-* [**Dependency**](https://github.com/yL3oft/zHomes/wiki/Dependency)
+* [**Introduction**](https://github.com/yL3oft/zHomes/wiki/Introduction)
 * [**Events**](https://github.com/yL3oft/zHomes/wiki/Events)
