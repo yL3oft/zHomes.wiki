@@ -1,3 +1,6 @@
+# Documentation
+* [Javadocs](https://jitpack.io/com/github/yL3oft/zHomes/latest/javadoc/)
+# Dependency
 For Maven users, you can add the API dependency like this:
 ```
 <repositories>
