@@ -13,7 +13,7 @@ For Maven users, you can add the API dependency like this:
   <dependency>
     <groupId>com.github.yL3oft</groupId>
     <artifactId>zHomes</artifactId>
-    <version>1.3.3</version>
+    <version>1.3.4</version>
     <scope>provided</scope>
   </dependency>
 </dependencies>
@@ -29,6 +29,6 @@ dependencyResolutionManagement {
 }
 
 dependencies {
-	implementation 'com.github.yL3oft:zHomes:1.3.3'
+	implementation 'com.github.yL3oft:zHomes:1.3.4'
 }
 ```
