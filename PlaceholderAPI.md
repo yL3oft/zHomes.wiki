@@ -9,4 +9,4 @@ You can find pretty much all you need to know about PlaceholderAPI in the [Place
 | %zhomes_numberofhomes% | Count up all players homes | Number |
 | %zhomes_homes% | Gets player's homes, in the same format as /homes | Text |
 | %zhomes_limit% | Gets the player limit of homes | Number |
-| %zhomes_numberofhomes/limit% | Count up all players homes/Gets the player limit of homes (`%zhomes_numberofhomes%/%zhomes_limit%`) | Number |
+| %zhomes_numberofhomes/limit% | Count up all players homes/Gets the player limit of homes (`%zhomes_numberofhomes%/%zhomes_limit%`) | Text |
