@@ -1,3 +1,5 @@
+# WIKI MOVED: https://docs.yleoft.me/zhomes
+(Old one is still available, but won't be updated)
 PlaceholderAPI is supported in zHomes, and have it own hook too!
 
 You can find pretty much all you need to know about PlaceholderAPI in the [PlaceholderAPI Wiki](https://github.com/PlaceholderAPI/PlaceholderAPI/wiki)
