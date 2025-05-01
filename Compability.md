@@ -1,3 +1,5 @@
+# WIKI MOVED: https://docs.yleoft.me/zhomes
+(Old one is still available, but won't be updated)
 # Requirements
 zHomes doesn't depend on any other other plugins, however, it does **soft depend** of some plugins, like [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 It is compiled with Java 17, so supports every java above 17
