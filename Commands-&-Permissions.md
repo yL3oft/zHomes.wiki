@@ -1,3 +1,5 @@
+# WIKI MOVED: https://docs.yleoft.me/zhomes
+(Old one is still available, but won't be updated)
 # Commands
 ## /sethome (Home)
 * **Permission:** `zhomes.commands.sethome` (Default: true)
