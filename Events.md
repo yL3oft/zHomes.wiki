@@ -1,3 +1,5 @@
+# WIKI MOVED: https://docs.yleoft.me/zhomes
+(Old one is still available, but won't be updated)
 ## Types of events
 Every command that have a argument for home, for example /sethome **(Home)**, will have 2 events:
 ### **PreEvent:**
